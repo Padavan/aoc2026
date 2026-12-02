@@ -3,7 +3,7 @@
 #include <unistd.h>
 
 #include "day01.h"
-// #include "day02.h"
+#include "day02.h"
 
 int main(void)
 {
@@ -13,7 +13,9 @@ int main(void)
     printf("=========================================================\n");
 
     run_day01();
-    // run_day02();
+    run_day02();
+
+    printf("=========================================================\n");
 
     return 0;
 }

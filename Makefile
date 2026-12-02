@@ -35,8 +35,8 @@ bin/advent2026: $(EXE_OBJS) $(SHARED_OBJS)
 	@echo "Making executable"
 	$(CC) $(CFLAGS) -o $@ $^
 
-bin/test: init $(SHARED_OBJS) $(TEST_OBJS)
-	@$(CC) $(CFLAGS) $(SHARED_OBJS) $(TEST_OBJS) -pthread -lrt -lm -lsubunit -lcheck -o $(BUILD_DIR)/test
+bin/test_runner: $(SHARED_OBJS) $(TEST_OBJS)
+	@$(CC) $(CFLAGS) $(SHARED_OBJS) $(TEST_OBJS) -pthread -lrt -lm -lsubunit -lcheck -o bin/test_runner
 
 lint:
 	@echo "Linting..."
