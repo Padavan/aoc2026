@@ -4,6 +4,7 @@
 
 #include "day01.h"
 #include "day02.h"
+#include "day03.h"
 
 int main(void)
 {
@@ -14,6 +15,7 @@ int main(void)
 
     run_day01();
     run_day02();
+    run_day03();
 
     printf("=========================================================\n");
 
